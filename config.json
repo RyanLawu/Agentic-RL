@@ -1,0 +1,20 @@
+{
+    "model_name": "Qwen/Qwen3-8B",
+    "use_bf16": true,
+    "lora_r": 8,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "lora_target_modules": ["q_proj", "v_proj"],
+    "max_length": 2048,
+    "grpo_epochs": 3,
+    "grpo_batch_size": 4,
+    "grpo_learning_rate": 1e-5,
+    "grpo_epsilon": 0.2,
+    "grpo_entropy_coef": 0.01,
+    "grpo_value_coef": 0.1,
+    "grpo_max_grad_norm": 1.0,
+    "grpo_kl_coef": 0.2,
+    "grpo_discount_factor": 0.99,
+    "log_wandb": false,
+    "output_dir": "./results"
+}
